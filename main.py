@@ -7,7 +7,7 @@ gives when asked why all the checks are green and nothing works.
 
 import os
 
-ENTRY = "All checks green \u2014 I mocked the database, the network, and the user, so the only thing left untested was production."
+ENTRY = "All checks green \u2014 I mocked the database, the network, and the user, and the only thing I never tested was production."
 
 
 def main():
