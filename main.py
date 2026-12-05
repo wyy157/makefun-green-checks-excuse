@@ -11,9 +11,8 @@ ENTRY = "All checks green \u2014 I mocked the database, the network, and the use
 
 
 def main():
-    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "entry.txt")
+    os.makedirs("/output", exist_ok=True)
+    path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as f:
         f.write(ENTRY + "\n")
     print(ENTRY)
