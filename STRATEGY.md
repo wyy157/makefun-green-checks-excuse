@@ -45,3 +45,12 @@ endpoint. Candidate B wins on the two criteria the judge weighs first.
 - `/output/entry.txt`: UTF-8, exactly the line above, 96 characters, one line,
   no trailing newline — inside the 1–140 gate.
 - `main.py` writes to the absolute path `/output/entry.txt`.
+
+## Revision (2026-12-06)
+
+The entry line itself is unchanged — it was already the strongest of the
+drafts. This revision adds a comment in `main.py` explaining why the line
+wins (the confession structure: a 400-assertion tautology defended as a
+loyal dependency) and a `validate()` guard that asserts the output is one
+line of 1–140 characters before writing, so the gate can never pass
+silently on a malformed entry.
